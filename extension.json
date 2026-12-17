@@ -5,17 +5,7 @@
   "languages": [
     {
       "id": "ruby",
-      "extensions": [
-        ".rb",
-        ".rbx",
-        ".rjs",
-        ".gemspec",
-        ".rake",
-        ".ru",
-        ".erb",
-        ".podspec",
-        ".rbi"
-      ],
+      "extensions": [".rb", ".rbx", ".rjs", ".gemspec", ".rake", ".ru", ".erb", ".podspec", ".rbi"],
       "fileNames": [
         "rakefile",
         "gemfile",
