@@ -76,7 +76,7 @@ const RE_PUNCTUATION = /^[:,;\{\}\[\]\.=\(\)<>\-\|\&\+\?\!\%\*\/\@\~]/
 const RE_NUMERIC = /^\d+/
 const RE_LINE_COMMENT = /^#.*/s
 const RE_EOF_START = /^<<\-?\s*([\w\!]+)/
-const RE_EOF_CONTENT = /.*/s
+const RE_EOF_CONTENT = /^.*/s
 // const RE_REGEX = /^\/.+/
 const RE_REGEX = /^\/.*\//
 const RE_STRING_ESCAPE = /^\\./
